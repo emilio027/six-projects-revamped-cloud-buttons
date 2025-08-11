@@ -1,0 +1,1 @@
+Streamlit legal ops automation: ETL + KPI dashboard (matters, utilization, AR aging, deadlines). Python, Pandas, SQL, CI.
